@@ -69,7 +69,7 @@ export default function HiringPipeline() {
               className="group relative p-8 bg-[#161E2D] border border-[#00D2FF]/10 hover:border-[#00D2FF]/35 transition-all duration-400 cursor-default overflow-hidden"
             >
               {/* Ghost number */}
-              <span className="absolute top-4 right-5 text-5xl font-black text-[#0A0F1A] group-hover:text-[#00D2FF]/8 transition-colors leading-none select-none">
+              <span className="absolute top-4 right-5 text-3xl md:text-5xl font-black text-[#0A0F1A] group-hover:text-[#00D2FF]/8 transition-colors leading-none select-none">
                 {step.num}
               </span>
 
@@ -78,7 +78,7 @@ export default function HiringPipeline() {
                 <step.Icon size={19} className="text-[#00D2FF]" />
               </div>
 
-              <h3 className="text-base font-black uppercase tracking-wider text-white mb-3">{step.title}</h3>
+              <h3 className="text-xs md:text-base font-black uppercase tracking-wider text-white mb-3">{step.title}</h3>
               <p className="text-[#94A3B8] text-sm leading-relaxed">{step.desc}</p>
 
               {/* Bottom fill */}
